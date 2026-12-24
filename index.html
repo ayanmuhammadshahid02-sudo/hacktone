@@ -1,0 +1,136 @@
+Index
+Index
+ · HTML
+<!DOCTYPE html>
+<html lang="ur-Latn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Food & Welfare Trust</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- Menu -->
+<header>
+  <nav class="wrap">
+    <a class="logo" href="#">Food &amp; Welfare Trust</a>
+    <button id="menu" type="button" aria-expanded="false">Menu</button>
+    <a href="#cases">Madad karein</a>
+    <a href="#programs">Programs</a>
+    <a href="#zakat">Zakat</a>
+    <a href="#how">Tareeqa</a>
+    <a href="#pay">Payment</a>
+    <a href="#help">Rabta</a>
+    <a class="btn gold" href="#donate">Donate</a>
+  </nav>
+</header>
+ 
+<!-- Hero: maqsad aur donation form -->
+<section class="hero">
+  <div class="wrap split">
+    <div>
+      <h1>Aap ka atiya, kisi ghar ka khana</h1>
+      <p>Ration, pakka hua khana aur zaroori madad, izzat ke saath mustahiq khandanon tak.</p>
+      <a class="btn line" href="#help">Volunteer banein</a>
+    </div>
+    <form id="donate" data-title="Donation">
+      <h2>Aaj kisi ka saath dein</h2>
+      <label>Atiye ki qisam<select name="Qisam"><option>Sadqa</option><option>Zakat</option><option>Atiya (donation)</option></select></label>
+      <label>Kitni baar<select name="Baar"><option>Ek dafa</option><option>Har mahine</option></select></label>
+      <div class="amounts">
+        <button type="button" data-amount="500">Rs 500</button>
+        <button type="button" data-amount="1000">Rs 1,000</button>
+        <button type="button" data-amount="5000">Rs 5,000</button>
+      </div>
+      <label>Raqam (Rs)<input id="amount" name="Raqam" type="number" min="1" required></label>
+      <label>Program<select name="Program"><option>Ration bag</option><option>Dastarkhwan</option><option>Welfare madad</option></select></label>
+      <label>Aap ka naam<input name="Naam" required></label>
+      <button class="btn gold">WhatsApp par donation bhejein</button>
+    </form>
+  </div>
+</section>
+ 
+<!-- Zaroorat mand bachay: tafseel script.js mein badlein -->
+<section id="cases" class="wrap">
+  <h2>In bachon ko aap ki madad chahiye</h2>
+  <p class="note">Ye namuna cards hain. Live karne se pehle asli tafseel likhein.</p>
+  <div class="cards" id="caseList"></div>
+</section>
+ 
+<!-- Programs -->
+<section id="programs" class="wrap">
+  <h2>Hamare programs</h2>
+  <div class="cards">
+    <article><span>🛍️</span><h3>Ration bags</h3><p>Mustahiq gharon ke liye aata, daal, chawal aur ghee.</p><button class="btn" data-program="Ration bag">Is mein donate karein</button></article>
+    <article><span>🍲</span><h3>Dastarkhwan</h3><p>Mazdooron aur musafiron ke liye muft garam khana.</p><button class="btn" data-program="Dastarkhwan">Is mein donate karein</button></article>
+    <article><span>🤝</span><h3>Welfare madad</h3><p>Taleem, ilaj aur sardi ke kapron mein sahara.</p><button class="btn" data-program="Welfare madad">Is mein donate karein</button></article>
+  </div>
+</section>
+ 
+<!-- Payment ke tareeqe: apne asli account yahan likhein -->
+<section id="pay" class="wrap">
+  <h2>Raqam kaise bhejein</h2>
+  <div class="cards">
+    <article><h3>JazzCash</h3><p>Apna JazzCash number likhein</p></article>
+    <article><h3>Easypaisa</h3><p>Apna Easypaisa number likhein</p></article>
+    <article><h3>Bank transfer</h3><p>Bank ka naam, account title aur IBAN likhein</p></article>
+  </div>
+  <p class="note">Raqam bhejne ke baad receipt ka screenshot WhatsApp par bhej dein.</p>
+</section>
+ 
+<!-- Zakat calculator -->
+<section id="zakat" class="wrap split">
+  <div>
+    <h2>Zakat calculator</h2>
+    <p>Apni raqam likhein, 2.5% zakat khud hisaab ho jayegi. Aaj ka nisab aur apne masail kisi aalim se tasdeeq kar lein.</p>
+  </div>
+  <form id="calc">
+    <label>Naqad aur bank balance<input type="number" min="0" class="plus"></label>
+    <label>Sona aur chandi ki qeemat<input type="number" min="0" class="plus"></label>
+    <label>Karobari maal<input type="number" min="0" class="plus"></label>
+    <label>Qarz jo ada karna hai<input type="number" min="0" id="debt"></label>
+    <label>Aaj ka nisab (Rs)<input type="number" min="1" id="nisab" required></label>
+    <p id="result" aria-live="polite"></p>
+    <button class="btn">Hisaab karein</button>
+  </form>
+</section>
+ 
+<!-- Kaam ka tareeqa -->
+<section id="how" class="wrap">
+  <h2>Madad kaise pohanchti hai</h2>
+  <ol class="steps">
+    <li><b>Darkhwast</b>Zaroorat mand ya parosi humein ittela dete hain.</li>
+    <li><b>Tasdeeq</b>Volunteer khamoshi se zaroorat check karte hain.</li>
+    <li><b>Pohanch</b>Ration ya madad ghar tak pohanchai jati hai.</li>
+  </ol>
+</section>
+ 
+<!-- Aam sawalat -->
+<section class="wrap">
+  <h2>Aam sawalat</h2>
+  <details><summary>Donation kaise bhejein?</summary><p>Payment wale hisse se tareeqa chunein, phir receipt WhatsApp par bhej dein.</p></details>
+  <details><summary>Madad kaise maangein?</summary><p>Neeche rabta form bhar kar WhatsApp par bhej dein.</p></details>
+  <details><summary>Volunteer kaise banein?</summary><p>Form mein "Volunteer banna hai" chunein.</p></details>
+</section>
+ 
+<!-- Madad / volunteer form -->
+<section id="help" class="wrap split">
+  <div>
+    <h2>Hum se rabta karein</h2>
+    <p>Madad chahiye ya waqt dena chahte hain? Form bhar dein.</p>
+  </div>
+  <form data-title="Request">
+    <label>Naam<input name="Naam" required></label>
+    <label>Phone<input name="Phone" type="tel" required></label>
+    <label>Maqsad<select name="Maqsad"><option>Madad chahiye</option><option>Volunteer banna hai</option></select></label>
+    <label>Tafseel<textarea name="Tafseel" rows="3"></textarea></label>
+    <button class="btn">WhatsApp par bhejein</button>
+  </form>
+</section>
+ 
+<footer><div class="wrap">Food &amp; Welfare Trust · WhatsApp: 0322 2246024</div></footer>
+<script src="script.js"></script>
+</body>
+</html>
+ 

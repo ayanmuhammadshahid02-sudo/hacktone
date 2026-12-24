@@ -1,0 +1,78 @@
+
+/* Rang */
+:root{--bg:#f6f8f5;--card:#fff;--text:#12261f;--dark:#0b3d2e;--gold:#f2b632;--border:#d5ded8;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#0c1713;--card:#15251f;--text:#e8f0ec;--border:#2d443a;color-scheme:dark}}
+ 
+/* Bunyadi setting */
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Manrope,system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+h1,h2,.logo{font-family:Fraunces,Georgia,serif;line-height:1.15}
+h1{font-size:clamp(2.5rem,6vw,4.2rem);margin-bottom:20px}
+h2{font-size:1.8rem;margin-bottom:20px}
+.wrap{max-width:1080px;margin:auto;padding:0 20px}
+section{scroll-margin-top:80px}
+section.wrap{padding-block:64px}
+ 
+/* Menu */
+header{position:sticky;top:0;background:var(--dark);color:#fff;z-index:1}
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:20px;padding-block:14px}
+nav a{color:inherit;text-decoration:none;font-weight:600}
+.logo{margin-right:auto;font-size:1.3rem}
+ 
+/* Hero */
+.hero{background:var(--dark);color:#fff;padding:56px 0 72px;border-bottom:6px solid var(--gold)}
+.hero p{font-size:1.15rem;margin-bottom:28px;max-width:45ch}
+.split{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:48px;align-items:center}
+ 
+/* Buttons */
+.btn{display:inline-block;background:var(--dark);color:#fff;border:2px solid transparent;border-radius:8px;padding:12px 22px;font:800 1rem Manrope,system-ui,sans-serif;text-align:center;text-decoration:none;cursor:pointer}
+.btn.gold,nav a.gold{background:var(--gold);color:#12261f}
+.btn.line{background:transparent;border-color:#fff;color:#fff}
+.btn:hover{filter:brightness(1.12)}
+ 
+/* Forms */
+form{background:var(--card);color:var(--text);padding:28px;border-radius:16px;display:grid;gap:14px;box-shadow:0 20px 40px #0003}
+form h2{margin:0;font-size:1.5rem}
+label{display:grid;gap:4px;font-weight:600;font-size:.9rem}
+input,select,textarea{width:100%;font:inherit;padding:11px;border:1px solid var(--border);border-radius:8px;background:var(--bg);color:var(--text)}
+.amounts{display:flex;gap:8px}
+.amounts button{flex:1;padding:10px;border:2px solid var(--border);border-radius:8px;background:transparent;color:inherit;font:inherit;font-weight:800;cursor:pointer}
+.amounts button.active{border-color:var(--gold);background:var(--gold);color:#12261f}
+ 
+/* Programs aur tareeqa */
+.cards,.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+article{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:28px}
+article span{font-size:2.4rem}
+.steps{list-style-position:inside}
+.steps li{border-top:4px solid var(--gold);padding-top:14px}
+.steps b{display:block;font-size:1.15rem}
+ 
+/* Footer */
+footer{background:var(--dark);color:#fff;padding:28px 0;text-align:center}
+ 
+/* Donation buttons aur payment */
+article .btn{margin-top:16px}
+.note{margin-top:20px;font-weight:600}
+ 
+/* Aam sawalat */
+details{border-bottom:1px solid var(--border);padding:16px 0}
+summary{font-weight:800;cursor:pointer}
+#result{font-weight:800}
+ 
+/* Mobile menu */
+#menu{display:none;background:none;border:2px solid #fff;color:#fff;border-radius:8px;padding:6px 14px;font:inherit;cursor:pointer}
+@media(max-width:700px){
+  #menu{display:block}
+  nav a:not(.logo){display:none}
+  nav.open a:not(.logo){display:block;width:100%;text-align:center}
+}
+ 
+/* Bachon ke cards */
+#cases .note{margin:0 0 20px}
+.case{padding:0;overflow:hidden}
+.photo{aspect-ratio:4/3;background:var(--border);display:grid;place-items:center;position:relative}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.case div:last-child{padding:20px}
+progress{width:100%;height:10px;accent-color:var(--gold)}
+ 
